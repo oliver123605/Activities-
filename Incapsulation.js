@@ -16,6 +16,7 @@ class BankAccount{
         this.#balance += amount;
         console.log('Deposited: $${amount}. New Balance: $${this.#balance}');
 
+        
     }
 }
 const myAccount = new BankAccount(100);
